@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Nebulamobile" parent="Theme.MaterialComponents.Light" />
+</resources>
